@@ -5,3 +5,4 @@ dist/
 out/
 build/
 node.zip
+node_install/
